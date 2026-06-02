@@ -1,0 +1,19 @@
+# Ignore Python bytecode cache directories anywhere in the project
+**/__pycache__/
+*.pyc
+
+# Ignore logs directory and all log files
+logs/
+*.log
+
+# Generated roadmap HTML reports (opt-in via ?save_html=true)
+reports/
+
+# Test coverage reports
+.coverage
+htmlcov/
+
+*.env
+*.pylintrc
+
+*.DS_Store
